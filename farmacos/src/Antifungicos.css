@@ -1,0 +1,173 @@
+
+body {
+	background: #f3f4f6;
+}
+
+.antifungicos-bg {
+	min-height: 100vh;
+	background: linear-gradient(120deg, #f3f4f6 0%, #e0e7ff 100%);
+	padding-bottom: 40px;
+}
+
+.antifungicos-header {
+	text-align: center;
+	padding-top: 2.5rem;
+	margin-bottom: 1.5rem;
+}
+.antifungicos-header h1 {
+	font-size: 2.7rem;
+	color: #312e81;
+	font-weight: 900;
+	margin-bottom: 0.2rem;
+	letter-spacing: 1px;
+}
+.antifungicos-header h2 {
+	font-size: 1.3rem;
+	color: #6366f1;
+	font-weight: 700;
+	margin-bottom: 0.5rem;
+}
+
+.intro-mecanismo-card {
+	display: flex;
+	align-items: flex-start;
+	gap: 1.3rem;
+	background: #fff;
+	border-radius: 18px;
+	box-shadow: 0 4px 24px rgba(99,102,241,0.10);
+	padding: 1.5rem 2rem 1.2rem 2rem;
+	max-width: 900px;
+	margin: 0 auto 2.2rem auto;
+}
+.icono-mecanismo {
+	flex-shrink: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #6366f1;
+	border-radius: 50%;
+	width: 64px;
+	height: 64px;
+	box-shadow: 0 2px 12px #b6c6f5;
+	margin-right: 0.5rem;
+}
+.intro-mecanismo-card h3 {
+	color: #312e81;
+	font-size: 1.18rem;
+	font-weight: 700;
+	margin-bottom: 0.3rem;
+}
+.intro-mecanismo-card p {
+	color: #374151;
+	font-size: 1.05rem;
+	margin: 0;
+}
+
+.barra-farmacos-nueva {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.7rem;
+	justify-content: center;
+	margin-bottom: 2.2rem;
+}
+.barra-farmacos-nueva button {
+	background: #fff;
+	color: #6366f1;
+	border: 2px solid #e0e7ff;
+	border-radius: 12px;
+	padding: 0.5rem 1.3rem;
+	font-size: 1.08rem;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background 0.18s, color 0.18s, border 0.18s, box-shadow 0.18s;
+	box-shadow: 0 1px 4px #e0e7ff;
+	outline: none;
+}
+.barra-farmacos-nueva button.activo, .barra-farmacos-nueva button:hover {
+	background: linear-gradient(90deg, #6366f1 60%, #3b82f6 100%);
+	color: #fff;
+	border: 2px solid #6366f1;
+	box-shadow: 0 2px 8px #b6c6f5;
+}
+
+.cards-grid-nueva {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+	gap: 2.5rem;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+.card-nueva {
+	display: flex;
+	align-items: flex-start;
+	gap: 1.1rem;
+	background: #fff;
+	border-radius: 20px;
+	box-shadow: 0 4px 24px rgba(99,102,241,0.13);
+	padding: 2.1rem 1.5rem 1.5rem 1.5rem;
+	border-left: 8px solid #6366f1;
+	position: relative;
+	overflow: hidden;
+	transition: transform 0.18s, box-shadow 0.18s;
+}
+.card-nueva:hover {
+	transform: translateY(-8px) scale(1.025);
+	box-shadow: 0 12px 40px rgba(99,102,241,0.18);
+}
+.icono-farmaco {
+	flex-shrink: 0;
+	margin-right: 0.5rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 54px;
+	height: 54px;
+	background: #e0e7ff;
+	border-radius: 50%;
+	box-shadow: 0 2px 8px #b6c6f5;
+}
+.contenido-farmaco {
+	flex: 1;
+}
+.nombre-nueva {
+	font-size: 1.35rem;
+	color: #312e81;
+	margin-bottom: 0.1rem;
+	font-weight: 800;
+	letter-spacing: 0.5px;
+}
+.clase-nueva {
+	font-size: 1.01rem;
+	color: #fff;
+	background: linear-gradient(90deg, #6366f1 60%, #3b82f6 100%);
+	padding: 0.18rem 0.9rem;
+	border-radius: 10px;
+	margin-bottom: 0.8rem;
+	display: inline-block;
+	font-weight: 600;
+	box-shadow: 0 2px 8px #b6c6f5;
+}
+.info-nueva {
+	margin-top: 0.5rem;
+	background: #f1f5fd;
+	border-radius: 10px;
+	padding: 0.8rem 1rem 0.5rem 1rem;
+	box-shadow: 0 1px 6px #e0e7ff;
+}
+.info-nueva strong {
+	color: #1e293b;
+	font-size: 1.09rem;
+	font-weight: 700;
+	display: block;
+	margin-bottom: 0.1rem;
+}
+.info-nueva p {
+	margin: 0 0 0.7rem 0;
+	color: #334155;
+	font-size: 1.01rem;
+	line-height: 1.5;
+}
+.info-nueva p:last-child {
+	margin-bottom: 0;
+}
+
