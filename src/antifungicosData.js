@@ -1,0 +1,133 @@
+// Datos de antifúngicos, mecanismos de acción, espectro y primera línea
+export const antifungicos = [
+  {
+    nombre: "Anidulafungina",
+    clase: "Equinocandinas",
+    mecanismo: "Inhibe la síntesis de β-(1,3)-D-glucano en la pared celular fúngica.",
+    espectro: "Candida spp. (incluyendo especies resistentes a azoles), Aspergillus spp. (actividad fungistática)",
+    primeraLinea: "Candidemia y otras infecciones invasivas por Candida (excepto C. parapsilosis)",
+  },
+  {
+    nombre: "Caspofungina",
+    clase: "Equinocandinas",
+    mecanismo: "Inhibe la síntesis de β-(1,3)-D-glucano en la pared celular fúngica.",
+    espectro: "Candida spp., Aspergillus spp.",
+    primeraLinea: "Candidemia, candidiasis esofágica, aspergilosis invasiva refractaria",
+  },
+  {
+    nombre: "Micafungina",
+    clase: "Equinocandinas",
+    mecanismo: "Inhibe la síntesis de β-(1,3)-D-glucano en la pared celular fúngica.",
+    espectro: "Candida spp., Aspergillus spp.",
+    primeraLinea: "Profilaxis y tratamiento de candidiasis invasiva",
+  },
+  {
+    nombre: "Nistatina",
+    clase: "Polienos",
+    mecanismo: "Se une al ergosterol de la membrana fúngica, formando poros y causando fuga de componentes celulares.",
+    espectro: "Candida spp. (uso tópico/oral, no sistémico)",
+    primeraLinea: "Candidiasis oral, cutánea y vaginal",
+  },
+  {
+    nombre: "Anfotericina B",
+    clase: "Polienos",
+    mecanismo: "Se une al ergosterol de la membrana fúngica, formando poros y causando fuga de componentes celulares.",
+    espectro: "Amplio: Candida spp., Cryptococcus, Aspergillus, Mucorales, Histoplasma, Coccidioides, Blastomyces",
+    primeraLinea: "Infecciones fúngicas sistémicas graves, meningitis criptocócica, mucormicosis",
+  },
+  // Imidazoles
+  {
+    nombre: "Ketoconazol",
+    clase: "Imidazol",
+    mecanismo: "Inhibe la síntesis de ergosterol al bloquear la enzima 14-α-demetilasa.",
+    adme: "VO, absorción depende de pH gástrico, metabolismo hepático CYP3A4, eliminación biliar",
+    celulasDiana: "Membrana celular",
+    espectro: "Dermatofitos, Candida spp. (uso tópico)",
+    farmacodinamica: "Fungistático (fungicida a altas dosis)",
+    embarazo: "C",
+    usos: "Tiñas, candidiasis mucocutánea",
+    efectosAdversos: "Hepatotoxicidad, inhibición esteroides"
+  },
+  {
+    nombre: "Miconazol",
+    clase: "Imidazol",
+    mecanismo: "Inhibe la síntesis de ergosterol al bloquear la enzima 14-α-demetilasa.",
+    adme: "Tópico/vaginal",
+    celulasDiana: "Membrana celular",
+    espectro: "Dermatofitos, Candida spp. (uso tópico)",
+    farmacodinamica: "Fungistático (fungicida a altas dosis)",
+    embarazo: "C",
+    usos: "Tiñas, candidiasis mucocutánea",
+    efectosAdversos: "Hepatotoxicidad, inhibición esteroides"
+  },
+  // Triazoles
+  {
+    nombre: "Itraconazol",
+    clase: "Triazol",
+    mecanismo: "Inhibe la síntesis de ergosterol al bloquear la enzima 14-α-demetilasa.",
+    adme: "VO, absorción con comida ácida, metabolismo hepático CYP3A4, t½ 24–42 h.",
+    celulasDiana: "Membrana celular",
+    espectro: "Histoplasma, Blastomyces, Sporothrix, Aspergillus",
+    farmacodinamica: "Fungistático",
+    embarazo: "C",
+    usos: "Histoplasmosis, blastomicosis",
+    efectosAdversos: "Ver ficha individual."
+  },
+  {
+    nombre: "Voriconazol",
+    clase: "Triazol",
+    mecanismo: "Inhibe la síntesis de ergosterol al bloquear la enzima 14-α-demetilasa.",
+    adme: "VO/IV, metabolismo hepático CYP2C19, CYP3A4, t½ 6 h.",
+    celulasDiana: "Membrana celular",
+    espectro: "Aspergilosis invasiva (primera línea)",
+    farmacodinamica: "Fungistático",
+    embarazo: "D",
+    usos: "",
+    efectosAdversos: "Ver ficha individual."
+  },
+  {
+    nombre: "Posaconazol",
+    clase: "Triazol",
+    mecanismo: "Inhibe la síntesis de ergosterol al bloquear la enzima 14-α-demetilasa.",
+    adme: "VO, biodisponibilidad con alimentos grasos, metabolismo glucuronidación, t½ 35 h.",
+    celulasDiana: "Membrana celular",
+    espectro: "Aspergillus, Mucorales",
+    farmacodinamica: "Fungistático",
+    embarazo: "C",
+    usos: "",
+    efectosAdversos: "Ver ficha individual."
+  },
+  {
+    nombre: "Isavuconazol",
+    clase: "Triazol",
+    mecanismo: "Inhibe la síntesis de ergosterol al bloquear la enzima 14-α-demetilasa.",
+    adme: "VO/IV, buena biodisponibilidad, metabolismo CYP3A4, t½ 56–104 h.",
+    celulasDiana: "Membrana celular",
+    espectro: "Aspergilosis, mucormicosis",
+    farmacodinamica: "Fungistático",
+    embarazo: "C",
+    usos: "",
+    efectosAdversos: "Ver ficha individual."
+  },
+  {
+    nombre: "Terbinafina",
+    clase: "Alilaminas",
+    mecanismo: "Inhibe la enzima escualeno epoxidasa, bloqueando la síntesis de ergosterol.",
+    espectro: "Dermatofitos (Trichophyton, Microsporum, Epidermophyton)",
+    primeraLinea: "Onicomicosis, tiña corporis, tiña pedis",
+  },
+  {
+    nombre: "Flucitosina",
+    clase: "Antimetabolitos",
+    mecanismo: "Inhibe la síntesis de ADN y ARN fúngico al convertirse en 5-fluorouracilo.",
+    espectro: "Candida spp., Cryptococcus neoformans (siempre en combinación)",
+    primeraLinea: "Meningitis criptocócica (junto con anfotericina B)",
+  },
+  {
+    nombre: "Griseofulvina",
+    clase: "Otros",
+    mecanismo: "Inhibe la mitosis fúngica al interferir con los microtúbulos.",
+    espectro: "Dermatofitos (Trichophyton, Microsporum, Epidermophyton)",
+    primeraLinea: "Tiña de la cabeza, tiña corporal",
+  },
+];
